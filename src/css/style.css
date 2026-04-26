@@ -123,8 +123,8 @@ svg {
 /* Base styles */
 
 ::selection {
-  background: white;
-  color: black;
+  background: rgb(55, 0, 255);
+  color: #fff;
 }
 
 body {
@@ -139,4 +139,9 @@ body {
 
 p {
   line-height: 1.5;
+}
+
+
+img {
+  max-width: 400px;
 }
